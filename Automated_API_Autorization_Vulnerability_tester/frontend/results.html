@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>API Security Tester - Results</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="results.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <h2>API Tester</h2>
+
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="index.html">Upload API</a></li>
+            <li><a href="index.html">Security Testing</a></li>
+            <li><a href="results.html">View Results</a></li>
+            <li><a href="history.html">Test History</a></li>
+        </ul>
+    </div>
+
+    <main class="main-content">
+
+        <h1>API Authorization Test Results</h1>
+
+        <p id="scanStatus">Loading results...</p>
+
+        <section class="result-cards">
+
+            <div class="result-card">
+                <h3>Total Endpoints</h3>
+                <p id="totalEndpoints">0</p>
+            </div>
+
+            <div class="result-card">
+                <h3>Passed Checks</h3>
+                <p id="passedChecks">0</p>
+            </div>
+
+            <div class="result-card">
+                <h3>Vulnerabilities Found</h3>
+                <p id="vulnerabilitiesFound">0</p>
+            </div>
+
+            <div class="result-card">
+                <h3>Security Score</h3>
+                <p id="securityScore">0%</p>
+            </div>
+
+        </section>
+
+        <section class="results-panel">
+
+            <h2>Findings</h2>
+
+            <div id="findingsContainer">
+                Loading findings...
+            </div>
+
+        </section>
+
+        <br>
+
+        <a href="index.html" class="back-button">
+            Back to Dashboard
+        </a>
+
+    </main>
+
+    <script src="results.js"></script>
+
+</body>
+</html>
